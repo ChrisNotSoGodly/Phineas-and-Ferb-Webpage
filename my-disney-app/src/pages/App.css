@@ -1,0 +1,89 @@
+.container {
+  max-width: 1200px; /* Increased width for more content space */
+  margin: 0 auto;    /* Center the content horizontally */
+  padding: 0 20px;   /* Reduced padding for better balance */
+  margin-top: 50px;  /* Increased space above the container */
+}
+
+.content-container {
+  margin-bottom: 70px; /* Increased spacing between sections */
+  padding: 0 15px;     /* Reduced padding for better balance */
+}
+
+.about-img {
+  border-radius: 8px; /* Optional: Add rounded corners to the image */
+}
+
+.paragraph-spacing {
+  margin-top: 20px;    /* Increased space above the paragraph */
+  margin-bottom: 20px; /* Increased space below the paragraph */
+  line-height: 1.6;    /* Keeps readability consistent */
+  max-width: 700px;    /* Increased width for better readability */
+  margin-left: auto;   /* Center the paragraph horizontally */
+  margin-right: auto;  /* Center the paragraph horizontally */
+  text-align: justify; /* Optional: Justify the text for a cleaner look */
+}
+
+.custom-carousel {
+  max-height: 500px; /* Limit the height of the carousel */
+  overflow: hidden; /* Prevent content from overflowing */
+  position: relative; /* Ensure captions are positioned relative to the carousel */
+}
+
+.custom-carousel img {
+  height: 500px; /* Ensure images fill the carousel height */
+  width: auto; /* Maintain aspect ratio */
+  object-fit: contain; /* Maintain aspect ratio and crop excess */
+}
+
+.custom-caption {
+  margin: auto; /* Center the caption horizontally */
+  transform: translateY(-10%) translateX(-6.5%); /* Adjust for centering */
+  color: white; /* Ensure text is visible */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8); /* Add shadow for better readability */
+  width: 80%; /* Optional: Limit the width of the caption for better readability */
+}
+
+.card {
+  height: 500px; /* Set a fixed height for all cards */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Distribute content evenly */
+}
+
+.card-img-top {
+  height: 300px; /* Set a fixed height for the image */
+  object-fit: cover; /* Ensure the image scales properly without distortion */
+}
+
+.card-body {
+  flex-grow: 1; /* Allow the body to take up remaining space */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Ensure text and button are spaced evenly */
+}
+
+.card-title {
+  font-size: 1.25rem; /* Adjust title size for consistency */
+  margin-bottom: 10px;
+}
+
+.card-text {
+  flex-grow: 10; /* Allow the text to grow and fill available space */
+  overflow: hidden; /* Prevent text overflow */
+  text-overflow: ellipsis; /* Add ellipsis if text overflows */
+  white-space: nowrap; /* Prevent wrapping */
+}
+
+.character-image {
+  width: 200px; /* Set a fixed width */
+  height: 200px; /* Set a fixed height */
+  object-fit: cover; /* Ensure the image scales properly without distortion */
+  border-radius: 8px; /* Optional: Add rounded corners */
+}
+
+img.character-image {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
